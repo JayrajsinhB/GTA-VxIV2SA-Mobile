@@ -47,6 +47,5 @@ Focus is on **environments** — maps, props, textures, and LODs — not mission
 ![Preview 10](screenshots/rRu78NNkitpXc2kabVdrQPqHqLTBxqLwL_z6fI0ZlSt_OneJE8IgoDpn73GV0SuoMsyo-PMgqOwHIO_YhSYhwA-7.jpg)  
 ![Preview 11](screenshots/y-n_e4ERkVTaFrfQB2TF7uyf_NHDO6WfzObkEjjH8YnzoNhv3EPh1tpZ0UvRKfEuzJ7lGkarmsQHP_VE21utzYUo.jpg)  
 
-Credits
-
+## Credits
 To be updated later.
